@@ -1,0 +1,12 @@
+{
+  "name": "dropits-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static clone of dropits.xyz with a local API proxy",
+  "scripts": {
+    "start": "node serve.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
