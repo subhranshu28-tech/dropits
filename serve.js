@@ -109,6 +109,6 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log("Dropits clone running at http://localhost:" + PORT);
+  console.log("Dropits running at http://localhost:" + PORT);
   console.log("API requests to /api/* are proxied to " + BACKEND);
 });
