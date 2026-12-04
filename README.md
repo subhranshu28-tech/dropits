@@ -1,4 +1,4 @@
-# Dropits Clone
+# Dropits
 
 A dependency-free, high-fidelity clone of [dropits.xyz](https://dropits.xyz/)
 built from its public frontend structure and live API. It supports the full
@@ -8,7 +8,7 @@ in-app QR code.
 
 > Educational demo. Not affiliated with or endorsed by Dropits.
 
-- **Repository:** https://github.com/subhranshu28-tech/dropits-clone
+- **Repository:** https://github.com/subhranshu28-tech/dropits
 - **Stack:** vanilla HTML/CSS/JS + a ~100-line Node static server/proxy
 - **Runtime dependencies:** none (Node 18+)
 - **Build step:** none
@@ -18,8 +18,8 @@ in-app QR code.
 ## Quick start
 
 ```bash
-git clone https://github.com/subhranshu28-tech/dropits-clone.git
-cd dropits-clone
+git clone https://github.com/subhranshu28-tech/dropits.git
+cd dropits
 node serve.js
 ```
 

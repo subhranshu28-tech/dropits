@@ -1,5 +1,5 @@
 {
-  "name": "dropits-clone",
+  "name": "dropits",
   "version": "1.0.0",
   "private": true,
   "description": "Static clone of dropits.xyz with a local API proxy",
